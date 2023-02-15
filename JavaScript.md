@@ -41,7 +41,31 @@ similar to let, const variables are hoisted to the top of the scope but are not 
 
 Javascript operators consist of `+ - * /`
 
-These operators are used on variables of course. String can be concatinated using '+'. `"hello" + " " + "World" = "Hello World"`
+These operators are used on variables of course. Strings can be concatenated using '+'. `"hello" + " " + "World" = "Hello World"`
+
+Javascript is not a class-based object-oriented language like java is. But, object-oriented programming is still possible.
+
+Classes are written as such:
+
+```
+class Person{
+    constructor(name, age, address){
+        this.name = name;
+        this.age = age;
+        this.address = address;
+    }
+}
+
+class Child extends Person{
+    constructor(name, age, address, school){
+        super(name, age, address);
+        this.school = school;
+    }
+}
+```
+This also shows how inheritance is done in JS.
+
+You can create an object like this: ``` const person = new Person("andre", 20, "123 joe street");```
 
 ***
 
@@ -52,11 +76,22 @@ String, Number, Bigint, Boolean, Undefined, Null, Symbol, Object
 
 The Object datatype can contain an Object, an array, or a Date
 
-In JavaScript, `let x = 16 + "people"` will give `x = "16people"`. `let x = 15 + 5 + "people"` will give `x = "20people"`. But, `let x = "people" + 15 + 5` gives `x = "people155"` because the first operand is a string. Which I found interseting.
+In JavaScript, `let x = 16 + "people"` will give `x = "16people"`. `let x = 15 + 5 + "people"` will give `x = "20people"`. But, `let x = "people" + 15 + 5` gives `x = "people155"` because the first operand is a string, which I found interesting.
 
 JavaScript variables are dynamic which means they can hold different data types. All JavaScript numbers are stored as floating point numbers.
 
 BigInt is a newer data type used to store integer values that are too big to be represented by a normal number. `let x = BigInt("123456789012345678901234567890")`
 
 Booleans can only be `true` and `false`.
+
+Commonly used data structures in JavaScript are Stack, Queue, Linked List, Hash table, and Tree.
+
+JavaScript libraries and frameworks make website and application development easier with wide-ranging features and functionalities.
+
+The most popular javascript libraries are JQuery, React.js, D3.js, underscore.js, and many more.
+
+***
+
+## Supported Paradigms
+
 
