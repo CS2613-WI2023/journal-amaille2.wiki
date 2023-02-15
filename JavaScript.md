@@ -205,3 +205,14 @@ Although, variables that store objects are called object references. The variabl
 JS is dynamically typed so all type checks are done at runtime. This allows you to assign a variable to anything without specifying the type.
 
 JS classes only supports single inheritance but there are methods like mixin. Mixin is a class containing methods that can be used by other classes without a need to inherit from it.
+
+
+## Under-the-Hood
+
+Native JavaScript is a scripting language. Although there are non browser environments like Node.js that are runtime environments.
+
+A JavaScript engine is what is used to compile JavaScript code. Depending on your browser, there are a few different engines. The stages of the JavaScript engine are as follows: Parser, AST, Interpreter produces ByteCode, Profiler, The compiler produces Optimized Code.
+
+JavaScript handles memory management for you. It will automatically allocate memory and frees it when they are not needed. You cannot directly access memory in JS.
+
+JavaScript, HTML, and CSS are very easy to use together. They are essentially made for eachother. JavaScript is used to perform changes to HTML and add functionality to it.
