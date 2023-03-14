@@ -2,5 +2,5 @@
 
 * ## [Python](https://github.com/CS2613-WI2023/journal-amaille2/wiki/Python)
 * ## [Javascript](https://github.com/CS2613-WI2023/journal-amaille2/wiki/JavaScript)
-* ## Racket
+* ## [Racket](https://github.com/CS2613-WI2023/journal-amaille2/wiki/Racket)
 * ## Matlab/Octave
