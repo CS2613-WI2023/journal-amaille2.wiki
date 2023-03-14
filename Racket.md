@@ -30,6 +30,12 @@ In Racket you can define by binding a name/identifier to a value/expression or c
 (define x 3)
 //defines x = 3
 
+(set! x 4)
+//changes the value of x
+
+(let ...)
+//is used for local binding
+
 (define y (+ x 1))
 //defines y that takes x and adds 1 to it
 
@@ -37,13 +43,33 @@ In Racket you can define by binding a name/identifier to a value/expression or c
     (+ x y))
 //make your own function that takes 2 parameters and sums them
 
+Arithmetic Operations:
+(+ x y) //addition
+(- x y) //substraction
+(* x y) //multiplication
+(/ x y) //division
+(modulo x y) //modulus
+
+Conditions:
+(if(...) (then) (else))
+ex:
+> (if (positive? -1) (#t) (#f))
+#f
+> (cond
+   [(positive? -5) (error "doesn't get here")]
+   [(zero? -5) (error "doesn't get here, either")]
+   [(positive? 5) 'here])
+'here
+
 //Call the function:
 
 >(sum-of-nums 10 5)
 15
 ```
 
-### Datatypes
+***
+
+## Data Structures and Libraries
 
 ```JavaScript
 Boolean
@@ -89,7 +115,39 @@ list of values
 '(1 2 3 4)
 ```
 
+
+Hash tables:
+explanation from [here](https://beautifulracket.com/explainer/data-structures.html)
+
+A hash table is a mapping of keys to values, which can them­selves be any data type. Hash values can be retrieved with hash-ref: 
+
+```JavaScript
+(define ht (hash
+            'foo "bar"
+            '(1 2 3) expt
+            42 #'(start-zombie-apocalypse)))
+
+(hash-ref ht '(1 2 3)) ; #<procedure:expt>
+(hash-ref ht 42) ; #<syntax:5:17 (start-zombie-apocalypse)>
+(hash-ref ht 'foo) ; "bar"
+```
+A hash table can be mutable—meaning, values can be added, deleted, or updated
+
 ***
 
-## Data Structures and Libraries
+## Supported Paradigms
+
+Racket is a functional programming language.
+
+Object oriented programming is supported using the racket/classes library. Inheritence is also possible as part of this library.
+
+Racket is imperative as the data type is not specified when declaring. So you only need/can to use dynamic typing.
+
+***
+
+## Under the Hood
+
+Racket code is compiled into bytecode. 
+
+Racket uses both malloc and allocation functions provided by a garbage collector.
 
