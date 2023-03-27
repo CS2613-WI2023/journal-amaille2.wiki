@@ -28,5 +28,15 @@ Semicolon acts differently in Matlab. They are not necessary but if left out, th
 ### Operators
 
 * `+` addition
-* ``
-* ``
+* `-` subtraction
+* `*` multiplication
+* `.*` array multiplication
+* `^` exponential
+* `.^` array exponential
+* `\` left-division
+* `/` right-division
+* `.\` array left-division
+* `./` array right-division
+
+### Data types
+
